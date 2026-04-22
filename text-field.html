@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Text field</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito+Sans:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Nunito Sans", system-ui, -apple-system, sans-serif;
+        line-height: 1.5;
+        height: 100vh;
+        background-color: #fff;
+      }
+
+      main {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        padding: 2rem;
+        min-height: 100vh;
+      }
+
+      section {
+        padding: 1.5rem 1.75rem 1.75rem;
+        border: 1px solid #ccc;
+        border-radius: 1px;
+        max-width: 480px;
+        width: 100%;
+        background-color: #fff;
+      }
+
+      h1 {
+        margin-bottom: 0.4rem;
+      }
+
+      p {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+      }
+
+      .form-field {
+        display: flex;
+        flex-direction: column;
+        margin-bottom: 32px;
+      }
+
+      .form-field__label {
+        font-size: 0.875rem;
+        font-weight: 400;
+        line-height: 1.25rem;
+        margin-bottom: 0.25rem;
+      }
+
+      .form-field__input {
+        background-color: #fff;
+        border: 1px solid #888;
+        border-radius: 1px;
+        font-size: 1rem;
+        height: 3.5rem;
+        color: #000;
+        font-family: inherit;
+        padding: 0.875rem 1rem;
+        vertical-align: top;
+        width: 100%;
+      }
+
+      .form-field__input:focus {
+        outline: none;
+        border-color: #0066ff;
+        box-shadow: 0 0 0 3px rgba(0, 102, 255, 0.1);
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <section>
+        <h1>Text field</h1>
+        <p>A simple text field example.</p>
+        <div class="form-field">
+          <label for="name" class="form-field__label">What's your name?</label>
+          <input type="text" id="name" class="form-field__input" />
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
